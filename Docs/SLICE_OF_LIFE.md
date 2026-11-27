@@ -40,3 +40,17 @@ The runtime uses Blueprints and UMG. The [Unreal editor scripts](../Tools/Unreal
 ## Verification
 
 The player passed 23 checks in a live PIE candidate session. Measured walking and running speeds reached 180 and 430 cm/s. The player turned 180°, sustained that heading for 1.54 seconds on the return leg, jumped and landed, then stopped at zero velocity. The camera retained its 90° field of view, 400 cm spring arm and collision test. The street placement comparison covered 752 existing actors.
+
+## Latest integration status — 27 November 2026
+
+The latest saved café PIE run passed 56 of 57 checks and traversed approximately 120 m using pawn movement and simulated engine key events. E opened dialogue, both choice branches were exercised, the parcel was collected and became hidden/noncolliding, the return conversation completed the objective, and movement/look controls were restored. Aoi's evaluated idle joints also changed over time.
+
+The remaining failure is `dialogue_typewriter_progress`. The first line appeared completely revealed too early after a simulated held E. `repair_cafe_input.py` includes a version 2 press latch that waits for E release before another interaction. Its authoring code awaits execution and a new passing Unreal validation run. The successful hand-in does not resolve this text reveal issue.
+
+The Win64 Development build/cook/stage/archive finished with exit code 0. The recorded run used `-BuildOnly`, so packaged launch, packaged interactions and runtime performance remain unverified. Full raw logs and build output are local under `Saved/Prompt14/` and `Saved/Builds/Prompt14/`.
+
+![Dialogue choices outside HANA](Images/SliceOfLife/Dialogue.png)
+
+![Completed tea errand](Images/SliceOfLife/QuestComplete.png)
+
+Both images are unmodified Unreal PIE captures at 1920×1020 and include editor chrome. The separate [player capture](Images/SliceOfLife/Player.png) is a 1920×1080 Unreal capture from candidate validation. These are retained development evidence from the recorded runs.

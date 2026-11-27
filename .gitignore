@@ -4,6 +4,7 @@
 /Intermediate/
 /Saved/
 /Plugins/**/Intermediate/
+/Build/Windows/FileOpenOrder/
 
 # Generated IDE files
 /.vs/

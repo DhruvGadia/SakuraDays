@@ -1,6 +1,12 @@
 # SakuraDays technical plan
 
-## Starting point
+## Current implementation — 27 November 2026
+
+The street now contains the Japanese town art pass, anime player, Aoi café interaction, UMG dialogue and session tea-parcel activity. Sakura Street uses BP_SakuraGameMode with BP_SakuraPlayer and the existing Third Person controller. The current character import and retarget assets are under Content/SakuraDays/Characters/FumiriyaCM. See [the activity guide](SLICE_OF_LIFE.md) for asset paths, controls and the latest validation limits.
+
+The player candidate passed 23 PIE checks. The full café run passed 56 of 57, with dialogue text reveal still requiring repair validation. A Win64 Development archive built successfully, with launch verification pending.
+
+## Original implementation baseline
 
 The project uses Unreal Engine 5.8.4 and the Third Person template. `/Game/ThirdPerson/Lvl_ThirdPerson` is the current editor and game default. Open the new milestone map explicitly during development so the existing startup flow is available as a fallback.
 
@@ -18,7 +24,7 @@ The project uses Unreal Engine 5.8.4 and the Third Person template. `/Game/Third
 
 Create planned content folders in the Unreal Content Browser as assets are added.
 
-## Implementation
+## Initial implementation plan
 
 1. Create the milestone map and reuse the template’s player controller, character, camera, and movement mappings. Place the player start, route boundaries, café blockout, and NPC interaction point. Verify navigation and collision before adding art.
 2. Add an NPC Blueprint with an interaction range. Reuse the project’s Enhanced Input setup where practical. Show the prompt within range and route the interact action to the nearby NPC.
@@ -26,7 +32,7 @@ Create planned content folders in the Unreal Content Browser as assets are added
 4. Add sakura meshes and a Niagara emitter for drifting petals. Use a bounded effect around the playable route. Tune spawn rate, lifetime, and bounds from the player camera during Play In Editor.
 5. Run a fresh Play In Editor test. Spawn, reach the café, enter and leave interaction range, complete and repeat dialogue, and confirm the street and petals read clearly during play.
 
-## Prototype level
+## Historical prototype level — 5 November 2026
 
 Open `/Game/SakuraDays/Maps/L_SakuraStreet` in the Content Browser. The graybox contains a 60 m ground strip, a 6 m road, two 3 m sidewalks with 15 cm curbs, perimeter collision, a café mass, three house plots, seven tree markers, and a player start on the left sidewalk. It explicitly uses `BP_ThirdPersonGameMode` and its existing player controls. The project startup map remains `Lvl_ThirdPerson`. See [the graybox layout and validation report](GRAYBOX_VALIDATION.md) for dimensions, test coverage, and remaining issues.
 
