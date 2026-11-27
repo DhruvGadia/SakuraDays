@@ -1,0 +1,3095 @@
+{
+  "exporterVersion": "VRoidStudio-0.8.1",
+  "meta": {
+    "version": "",
+    "author": "",
+    "contactInformation": "",
+    "reference": "",
+    "title": "Sakurada Fumiriya",
+    "texture": 29,
+    "allowedUserName": "Everyone",
+    "violentUssageName": "Allow",
+    "sexualUssageName": "Allow",
+    "commercialUssageName": "Allow",
+    "otherPermissionUrl": "",
+    "licenseName": "CC0",
+    "otherLicenseUrl": ""
+  },
+  "humanoid": {
+    "humanBones": [
+      {
+        "bone": "hips",
+        "node": 3,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftUpperLeg",
+        "node": 99,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightUpperLeg",
+        "node": 104,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftLowerLeg",
+        "node": 100,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightLowerLeg",
+        "node": 105,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftFoot",
+        "node": 101,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightFoot",
+        "node": 106,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "spine",
+        "node": 4,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "chest",
+        "node": 5,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "neck",
+        "node": 7,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "head",
+        "node": 8,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftShoulder",
+        "node": 51,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightShoulder",
+        "node": 75,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftUpperArm",
+        "node": 52,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightUpperArm",
+        "node": 76,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftLowerArm",
+        "node": 53,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightLowerArm",
+        "node": 77,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftHand",
+        "node": 54,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightHand",
+        "node": 78,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftToes",
+        "node": 102,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightToes",
+        "node": 107,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftEye",
+        "node": 10,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightEye",
+        "node": 12,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftThumbProximal",
+        "node": 71,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftThumbIntermediate",
+        "node": 72,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftThumbDistal",
+        "node": 73,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftIndexProximal",
+        "node": 55,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftIndexIntermediate",
+        "node": 56,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftIndexDistal",
+        "node": 57,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftMiddleProximal",
+        "node": 63,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftMiddleIntermediate",
+        "node": 64,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftMiddleDistal",
+        "node": 65,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftRingProximal",
+        "node": 67,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftRingIntermediate",
+        "node": 68,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftRingDistal",
+        "node": 69,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftLittleProximal",
+        "node": 59,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftLittleIntermediate",
+        "node": 60,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "leftLittleDistal",
+        "node": 61,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightThumbProximal",
+        "node": 95,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightThumbIntermediate",
+        "node": 96,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightThumbDistal",
+        "node": 97,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightIndexProximal",
+        "node": 79,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightIndexIntermediate",
+        "node": 80,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightIndexDistal",
+        "node": 81,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightMiddleProximal",
+        "node": 87,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightMiddleIntermediate",
+        "node": 88,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightMiddleDistal",
+        "node": 89,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightRingProximal",
+        "node": 91,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightRingIntermediate",
+        "node": 92,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightRingDistal",
+        "node": 93,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightLittleProximal",
+        "node": 83,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightLittleIntermediate",
+        "node": 84,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "rightLittleDistal",
+        "node": 85,
+        "useDefaultValues": true
+      },
+      {
+        "bone": "upperChest",
+        "node": 6,
+        "useDefaultValues": true
+      }
+    ],
+    "armStretch": 0.05,
+    "legStretch": 0.05,
+    "upperArmTwist": 0.5,
+    "lowerArmTwist": 0.5,
+    "upperLegTwist": 0.5,
+    "lowerLegTwist": 0.5,
+    "feetSpacing": 0,
+    "hasTranslationDoF": false
+  },
+  "firstPerson": {
+    "firstPersonBone": 8,
+    "firstPersonBoneOffset": {
+      "x": 0,
+      "y": 0.06,
+      "z": 0
+    },
+    "meshAnnotations": [],
+    "lookAtTypeName": "Bone",
+    "lookAtHorizontalInner": {
+      "curve": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "xRange": 90,
+      "yRange": 8
+    },
+    "lookAtHorizontalOuter": {
+      "curve": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "xRange": 90,
+      "yRange": 12
+    },
+    "lookAtVerticalDown": {
+      "curve": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "xRange": 90,
+      "yRange": 10
+    },
+    "lookAtVerticalUp": {
+      "curve": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "xRange": 90,
+      "yRange": 10
+    }
+  },
+  "blendShapeMaster": {
+    "blendShapeGroups": [
+      {
+        "name": "Neutral",
+        "presetName": "neutral",
+        "binds": [],
+        "materialValues": []
+      },
+      {
+        "name": "A",
+        "presetName": "a",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 23,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "I",
+        "presetName": "i",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 24,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "U",
+        "presetName": "u",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 25,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "E",
+        "presetName": "e",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 26,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "O",
+        "presetName": "o",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 27,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Blink",
+        "presetName": "blink",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 10,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Blink_L",
+        "presetName": "blink_l",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 12,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Blink_R",
+        "presetName": "blink_r",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 11,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Angry",
+        "presetName": "angry",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 2,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Fun",
+        "presetName": "fun",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 0,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Joy",
+        "presetName": "joy",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 3,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Sorrow",
+        "presetName": "sorrow",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 1,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      },
+      {
+        "name": "Surprised",
+        "presetName": "unknown",
+        "binds": [
+          {
+            "mesh": 0,
+            "index": 4,
+            "weight": 100
+          }
+        ],
+        "materialValues": []
+      }
+    ]
+  },
+  "secondaryAnimation": {
+    "boneGroups": [
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.0284111425,
+        "bones": [
+          13
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.6358974,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.0190778673,
+        "bones": [
+          16
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.6923077,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.0217306241,
+        "bones": [
+          19
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.615384638,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.0211416259,
+        "bones": [
+          22
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.72307694,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.01,
+        "bones": [
+          25
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.00659881532,
+        "bones": [
+          28
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.01,
+        "bones": [
+          31
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.01,
+        "bones": [
+          34
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.00643319637,
+        "bones": [
+          37
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.743589759,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.009566575,
+        "bones": [
+          40
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.01,
+        "bones": [
+          43
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.01,
+        "bones": [
+          45
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "comment": "",
+        "stiffiness": 0.4,
+        "gravityPower": 0,
+        "gravityDir": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "dragForce": 0.4,
+        "center": -1,
+        "hitRadius": 0.01,
+        "bones": [
+          48
+        ],
+        "colliderGroups": [
+          3,
+          4,
+          7,
+          5,
+          8,
+          6,
+          9,
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "colliderGroups": [
+      {
+        "node": 4,
+        "colliders": [
+          {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "radius": 0.11999999
+          }
+        ]
+      },
+      {
+        "node": 6,
+        "colliders": [
+          {
+            "offset": {
+              "x": 3.49245965e-10,
+              "y": 0.000703811646,
+              "z": 0.009975202
+            },
+            "radius": 0.1
+          },
+          {
+            "offset": {
+              "x": -0.0499999933,
+              "y": 0.0641349554,
+              "z": -0.0145499511
+            },
+            "radius": 0.07
+          },
+          {
+            "offset": {
+              "x": 0.05000001,
+              "y": 0.0641349554,
+              "z": -0.0145499539
+            },
+            "radius": 0.07
+          }
+        ]
+      },
+      {
+        "node": 7,
+        "colliders": [
+          {
+            "offset": {
+              "x": -6.693881e-09,
+              "y": 0.02753067,
+              "z": 0.0176368579
+            },
+            "radius": 0.0499999933
+          }
+        ]
+      },
+      {
+        "node": 8,
+        "colliders": [
+          {
+            "offset": {
+              "x": -3.835885e-08,
+              "y": 0.09669185,
+              "z": -0.004491077
+            },
+            "radius": 0.101131484
+          }
+        ]
+      },
+      {
+        "node": 52,
+        "colliders": [
+          {
+            "offset": {
+              "x": 0.000448733568,
+              "y": -0.009898543,
+              "z": -0.00134824868
+            },
+            "radius": 0.05
+          },
+          {
+            "offset": {
+              "x": -0.074469164,
+              "y": -0.0133668184,
+              "z": -0.0008192542
+            },
+            "radius": 0.05
+          },
+          {
+            "offset": {
+              "x": -0.149387062,
+              "y": -0.0168350935,
+              "z": -0.000290260185
+            },
+            "radius": 0.05
+          }
+        ]
+      },
+      {
+        "node": 53,
+        "colliders": [
+          {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": -9.313226e-10
+            },
+            "radius": 0.03
+          },
+          {
+            "offset": {
+              "x": -0.04982865,
+              "y": -0.000125050545,
+              "z": 0.004134125
+            },
+            "radius": 0.035
+          },
+          {
+            "offset": {
+              "x": -0.0996573,
+              "y": -0.00024998188,
+              "z": 0.008268252
+            },
+            "radius": 0.03
+          },
+          {
+            "offset": {
+              "x": -0.149485916,
+              "y": -0.000375032425,
+              "z": 0.012402378
+            },
+            "radius": 0.03
+          }
+        ]
+      },
+      {
+        "node": 54,
+        "colliders": [
+          {
+            "offset": {
+              "x": -0.019931674,
+              "y": -0.0001206398,
+              "z": 0.00164842233
+            },
+            "radius": 0.03
+          }
+        ]
+      },
+      {
+        "node": 76,
+        "colliders": [
+          {
+            "offset": {
+              "x": -0.000448718667,
+              "y": -0.009898543,
+              "z": -0.00134819
+            },
+            "radius": 0.05
+          },
+          {
+            "offset": {
+              "x": 0.07446918,
+              "y": -0.0133668184,
+              "z": -0.00081927795
+            },
+            "radius": 0.05
+          },
+          {
+            "offset": {
+              "x": 0.149387091,
+              "y": -0.0168349743,
+              "z": -0.000290366355
+            },
+            "radius": 0.05
+          }
+        ]
+      },
+      {
+        "node": 77,
+        "colliders": [
+          {
+            "offset": {
+              "x": -2.98023224e-08,
+              "y": 0,
+              "z": 0
+            },
+            "radius": 0.03
+          },
+          {
+            "offset": {
+              "x": 0.04982862,
+              "y": -0.000124931335,
+              "z": 0.00413398631
+            },
+            "radius": 0.035
+          },
+          {
+            "offset": {
+              "x": 0.09965727,
+              "y": -0.000249862671,
+              "z": 0.008267973
+            },
+            "radius": 0.03
+          },
+          {
+            "offset": {
+              "x": 0.149485946,
+              "y": -0.0003746748,
+              "z": 0.0124019589
+            },
+            "radius": 0.03
+          }
+        ]
+      },
+      {
+        "node": 78,
+        "colliders": [
+          {
+            "offset": {
+              "x": 0.0199316144,
+              "y": -0.000120520592,
+              "z": 0.00164836459
+            },
+            "radius": 0.03
+          }
+        ]
+      }
+    ]
+  },
+  "materialProperties": [
+    {
+      "name": "M00_000_00_FaceBrow_00_FACE",
+      "renderQueue": 3000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.193,
+        "_OutlineScaledMaxDistance": 4.63,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 2,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 5,
+        "_DstBlend": 10,
+        "_ZWrite": 0
+      },
+      "vectorProperties": {
+        "_Color": [
+          0.368627459,
+          0.274509817,
+          0.270588249,
+          1
+        ],
+        "_ShadeColor": [
+          0.368627459,
+          0.274509817,
+          0.270588249,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 0,
+        "_ShadeTexture": 0,
+        "_BumpMap": 1,
+        "_SphereAdd": 2,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHABLEND_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_FaceMouth_00_FACE",
+      "renderQueue": 2000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 0,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 4,
+        "_ShadeTexture": 4,
+        "_BumpMap": 1,
+        "_SphereAdd": 3,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_EyeIris_00_EYE",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 6,
+        "_ShadeTexture": 6,
+        "_BumpMap": 1,
+        "_SphereAdd": 3,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_EyeHighlight_00_EYE",
+      "renderQueue": 3000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 2,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 5,
+        "_DstBlend": 10,
+        "_ZWrite": 0
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 7,
+        "_ShadeTexture": 7,
+        "_BumpMap": 1,
+        "_SphereAdd": 3,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHABLEND_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_EyeWhite_00_EYE",
+      "renderQueue": 2000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 0,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 8,
+        "_ShadeTexture": 8,
+        "_BumpMap": 1,
+        "_SphereAdd": 3,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_Face_00_SKIN",
+      "renderQueue": 2000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.9,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.075,
+        "_OutlineScaledMaxDistance": 4.63,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 0,
+        "_OutlineWidthMode": 1,
+        "_OutlineColorMode": 0,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 9,
+        "_ShadeTexture": 9,
+        "_BumpMap": 10,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3,
+        "_OutlineWidthTexture": 12
+      },
+      "keywordMap": {
+        "MTOON_OUTLINE_COLOR_FIXED": true,
+        "MTOON_OUTLINE_WIDTH_WORLD": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_FaceEyelash_00_FACE",
+      "renderQueue": 4500,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 2,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 5,
+        "_DstBlend": 10,
+        "_ZWrite": 0
+      },
+      "vectorProperties": {
+        "_Color": [
+          0.368627459,
+          0.274509817,
+          0.270588249,
+          1
+        ],
+        "_ShadeColor": [
+          0.368627459,
+          0.274509817,
+          0.270588249,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 13,
+        "_ShadeTexture": 13,
+        "_BumpMap": 1,
+        "_SphereAdd": 3,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHABLEND_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_FaceEyeline_00_FACE",
+      "renderQueue": 3000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 2,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 5,
+        "_DstBlend": 10,
+        "_ZWrite": 0
+      },
+      "vectorProperties": {
+        "_Color": [
+          0.368627459,
+          0.274509817,
+          0.270588249,
+          1
+        ],
+        "_ShadeColor": [
+          0.368627459,
+          0.274509817,
+          0.270588249,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 14,
+        "_ShadeTexture": 14,
+        "_BumpMap": 1,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHABLEND_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_00_EyeExtra_01_EYE",
+      "renderQueue": 3000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.193,
+        "_OutlineScaledMaxDistance": 4.63,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 2,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 5,
+        "_DstBlend": 10,
+        "_ZWrite": 0
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 15,
+        "_ShadeTexture": 15,
+        "_BumpMap": 1,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHABLEND_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_001_01_Body_00_SKIN",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.075,
+        "_OutlineScaledMaxDistance": 4.63,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 1,
+        "_OutlineColorMode": 1,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 16,
+        "_ShadeTexture": 16,
+        "_BumpMap": 17,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "MTOON_OUTLINE_COLOR_MIXED": true,
+        "MTOON_OUTLINE_WIDTH_WORLD": true,
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_001_01_Tops_01_CLOTH",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.075,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 1,
+        "_OutlineColorMode": 0,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 18,
+        "_ShadeTexture": 18,
+        "_BumpMap": 1,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "MTOON_OUTLINE_COLOR_FIXED": true,
+        "MTOON_OUTLINE_WIDTH_WORLD": true,
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_001_01_AccessoryNeck_01_CLOTH",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.075,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 1,
+        "_OutlineColorMode": 0,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 19,
+        "_ShadeTexture": 19,
+        "_BumpMap": 1,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "MTOON_OUTLINE_COLOR_FIXED": true,
+        "MTOON_OUTLINE_WIDTH_WORLD": true,
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_001_01_Bottoms_01_CLOTH",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.075,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 1,
+        "_OutlineColorMode": 0,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 20,
+        "_ShadeTexture": 20,
+        "_BumpMap": 1,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "MTOON_OUTLINE_COLOR_FIXED": true,
+        "MTOON_OUTLINE_WIDTH_WORLD": true,
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_001_01_Shoes_01_CLOTH",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.6,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.075,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 1,
+        "_OutlineColorMode": 0,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_ShadeColor": [
+          0.97,
+          0.81,
+          0.86,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0.274509817,
+          0.09019608,
+          0.1254902,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 21,
+        "_ShadeTexture": 21,
+        "_BumpMap": 1,
+        "_SphereAdd": 11,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "MTOON_OUTLINE_COLOR_FIXED": true,
+        "MTOON_OUTLINE_WIDTH_WORLD": true,
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Opaque"
+      }
+    },
+    {
+      "name": "M00_000_HairBack_00_HAIR",
+      "renderQueue": 3000,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.3,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0.165,
+        "_OutlineScaledMaxDistance": 1,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 2,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 1,
+        "_CullMode": 2,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 5,
+        "_DstBlend": 10,
+        "_ZWrite": 0
+      },
+      "vectorProperties": {
+        "_Color": [
+          0.492208034,
+          0.23583813,
+          0.6936416,
+          1
+        ],
+        "_ShadeColor": [
+          0.239364177,
+          0.262327552,
+          0.583815038,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 22,
+        "_ShadeTexture": 22,
+        "_BumpMap": 23,
+        "_SphereAdd": 24,
+        "_EmissionMap": 3
+      },
+      "keywordMap": {
+        "_ALPHABLEND_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "Transparent"
+      }
+    },
+    {
+      "name": "F00_000_Hair_00_HAIR_01",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.3,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0,
+        "_OutlineScaledMaxDistance": 2.71,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 0,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          0.971098244,
+          0.7147283,
+          0.6215029,
+          1
+        ],
+        "_ShadeColor": [
+          0.400924772,
+          0.3065896,
+          0.5895954,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0.7398844,
+          0.221965328,
+          0,
+          1
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 25,
+        "_ShadeTexture": 25,
+        "_BumpMap": 26,
+        "_SphereAdd": 24,
+        "_EmissionMap": 27
+      },
+      "keywordMap": {
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "TransparentCutout"
+      }
+    },
+    {
+      "name": "F00_000_Hair_00_HAIR_02",
+      "renderQueue": 2450,
+      "shader": "VRM/MToon",
+      "floatProperties": {
+        "_Cutoff": 0.5,
+        "_BumpScale": 1,
+        "_ReceiveShadowRate": 1,
+        "_ShadingGradeRate": 1,
+        "_ShadeShift": -0.3,
+        "_ShadeToony": 0,
+        "_LightColorAttenuation": 0,
+        "_IndirectLightIntensity": 0.1,
+        "_OutlineWidth": 0,
+        "_OutlineScaledMaxDistance": 2.71,
+        "_OutlineLightingMix": 1,
+        "_DebugMode": 0,
+        "_BlendMode": 1,
+        "_OutlineWidthMode": 0,
+        "_OutlineColorMode": 0,
+        "_CullMode": 0,
+        "_OutlineCullMode": 1,
+        "_SrcBlend": 1,
+        "_DstBlend": 0,
+        "_ZWrite": 1
+      },
+      "vectorProperties": {
+        "_Color": [
+          0.492208034,
+          0.23583813,
+          0.6936416,
+          1
+        ],
+        "_ShadeColor": [
+          0.239364177,
+          0.262327552,
+          0.583815038,
+          1
+        ],
+        "_MainTex": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_BumpMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ReceiveShadowTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_ShadingGradeTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_SphereAdd": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "_EmissionMap": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineWidthTexture": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "_OutlineColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "textureProperties": {
+        "_MainTex": 28,
+        "_ShadeTexture": 28,
+        "_BumpMap": 26,
+        "_SphereAdd": 24,
+        "_EmissionMap": 27
+      },
+      "keywordMap": {
+        "_ALPHATEST_ON": true,
+        "_NORMALMAP": true
+      },
+      "tagMap": {
+        "RenderType": "TransparentCutout"
+      }
+    }
+  ]
+}

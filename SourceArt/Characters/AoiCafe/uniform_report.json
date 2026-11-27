@@ -1,0 +1,12 @@
+{
+  "source": "CC0 pixiv VRoid beta Sakurada Fumiriya; see ../SakuradaFumiriya/PROVENANCE.md",
+  "adaptation": "Original HANA sage vest, warm cream sleeves and sewn flower/HANA badge",
+  "texture_size": [
+    2048,
+    2048
+  ],
+  "alpha_identical": true,
+  "mesh_and_rig_modified": false,
+  "player_texture_modified": false,
+  "preview": "Blender material preview; Unreal gameplay validation is separate"
+}

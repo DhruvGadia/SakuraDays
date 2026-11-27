@@ -17,8 +17,9 @@ SakuraDays is a Blueprint-first Unreal Engine project exploring a quiet, anime-i
 - Fixed-reference and gameplay-camera captures, documented art direction, import validation and a full Play-in-Editor traversal test.
 - Three Dream Loop refinement passes with warmer daylight, controlled pink/green colors, clearer paving and 32 passing PIE checks per pass. Original before-and-after Unreal captures are retained.
 - A focused follow-up using the full reference set, with clearer residential shade, warmer HANA glazing and another 32 passing PIE checks. Geometry, collision and cameras were preserved.
+- Prompt 14 adds an anime player candidate, Aoi at HANA, dialogue choices and a session-only tea-parcel errand. See the [slice-of-life guide](Docs/SLICE_OF_LIFE.md) for controls, scope and the latest verification status.
 
-The anime player character, NPC and dialogue, café interior, further architectural and shading polish, audio, performance profiling and packaging are still ahead. See the [roadmap](Docs/ROADMAP.md), [technical plan](Docs/TECHNICAL_PLAN.md), [town refinement report](Docs/TOWN_REFINEMENT.md), [initial anime comparison](Docs/ANIME_VISUAL_REFINEMENT.md) and [latest reference update](Docs/PROMPT13_REFERENCE_UPDATE.md).
+The café interior, persistent progress, broader NPC behavior, further character/architectural/shading polish, audio, performance profiling and packaging are still ahead. See the [roadmap](Docs/ROADMAP.md), [technical plan](Docs/TECHNICAL_PLAN.md), [town refinement report](Docs/TOWN_REFINEMENT.md), [initial anime comparison](Docs/ANIME_VISUAL_REFINEMENT.md) and [latest reference update](Docs/PROMPT13_REFERENCE_UPDATE.md).
 
 ## Getting started
 
@@ -48,6 +49,7 @@ The project targets desktop scalability, with hardware ray tracing initially dis
 | `SourceArt/Environment/JapaneseTown01/` | Ramen exterior, Japanese signs, neighborhood details and editable Blender source |
 | `SourceArt/Architecture/HouseTownVariants/` | Derived flat-roof and hip-roof house revisions |
 | `SourceArt/Foliage/SakuraTreeKitV2/` | Refined canopy sources, optimized render LODs, atlas and previews |
+| `SourceArt/Characters/` | Licensed character source and conversion tools, Aoi uniform and tea-parcel source |
 | `Tools/Unreal/` | Repeatable asset import, street assembly and PIE validation scripts |
 | `Docs/` | Roadmap, technical plan, art direction, screenshots and validation evidence |
 | `References/` | Prepared visual target for future art review |
@@ -56,4 +58,4 @@ Unreal `.uasset` and `.umap` files and Blender `.blend` files use Git LFS. Gener
 
 ## Development notes
 
-The existing Third Person content and controls are preserved while milestone work is developed in a separate map. See [AGENTS.md](AGENTS.md) for project conventions and [art direction](Docs/ART_DIRECTION.md) for the intended visual identity. No license is currently specified; contact the project owner before reusing project content.
+The existing Third Person content and controls are preserved while milestone work is developed in a separate map. See [AGENTS.md](AGENTS.md) for project conventions and [art direction](Docs/ART_DIRECTION.md) for the intended visual identity. No project-wide license is currently specified; contact the project owner before reusing project content. The Sakurada Fumiriya character has its own documented [CC0 source provenance](SourceArt/Characters/SakuradaFumiriya/PROVENANCE.md); that does not change the terms of other project or Unreal template assets.

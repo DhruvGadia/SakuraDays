@@ -1,0 +1,72 @@
+{
+  "armatures": 1,
+  "bone_count": 107,
+  "meshes": [
+    {
+      "name": "Face",
+      "vertices": 2330,
+      "unweighted_vertices": 0,
+      "armature_modifier": true,
+      "morphs": [
+        "Basis",
+        "Fun",
+        "Sorrow",
+        "Angry",
+        "Joy",
+        "Surprised",
+        "target_5",
+        "target_6",
+        "target_7",
+        "target_8",
+        "target_9",
+        "Blink",
+        "Blink_R",
+        "Blink_L",
+        "target_13",
+        "target_14",
+        "target_15",
+        "target_16",
+        "target_17",
+        "target_18",
+        "target_19",
+        "target_20",
+        "target_21",
+        "target_22",
+        "A",
+        "I",
+        "U",
+        "E",
+        "O",
+        "target_28",
+        "target_29",
+        "target_30",
+        "target_31",
+        "target_32",
+        "target_33",
+        "target_34",
+        "target_35",
+        "target_36",
+        "target_37",
+        "target_38"
+      ]
+    },
+    {
+      "name": "Hair001",
+      "vertices": 19198,
+      "unweighted_vertices": 0,
+      "armature_modifier": true,
+      "morphs": []
+    },
+    {
+      "name": "Body",
+      "vertices": 7747,
+      "unweighted_vertices": 0,
+      "armature_modifier": true,
+      "morphs": []
+    }
+  ],
+  "blink_max_displacement_m": 0.025217682496080845,
+  "neutral_height_m": 1.7498591151379514,
+  "forearm_pose_max_vertex_displacement_m": 0.0531676981276905,
+  "status": "PASS: FBX reimport, all vertices weighted, armature binding, facial morph deltas, pose deformation"
+}
