@@ -25,6 +25,22 @@ The first café errand is playable from start to finish. Character polish, persi
 
 *Aoi offers the tea errand in the Windows Development build. Captured in-game at 1920×1080.*
 
+## More screenshots
+
+| Sakura Street | Japanese storefronts |
+| --- | --- |
+| ![Sakura-lined main street](Docs/Images/Town_MainStreet.png) | ![Local storefronts](Docs/Images/Town_Storefront.png) |
+| HANA Café | Residential street |
+| ![HANA Café exterior](Docs/Images/Town_Hana.png) | ![Japanese houses](Docs/Images/Town_Residential.png) |
+
+These are captured Unreal development views. The café image above shows the packaged game with the dialogue interface.
+
+## Example activity
+
+Talk to Aoi outside HANA Café and choose **I can help**. Follow the objective to the noticeboard, collect the tea parcel with **E**, then return to Aoi for the final conversation. Choose **Maybe another time** to leave the errand available for a later conversation in the same play session.
+
+![Tea errand completed in Play-in-Editor](Docs/Images/SliceOfLife/QuestComplete.png)
+
 ## Current verification
 
 | Area | Latest recorded result |
