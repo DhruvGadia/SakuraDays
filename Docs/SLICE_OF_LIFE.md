@@ -43,14 +43,26 @@ The player passed 23 checks in a live PIE candidate session. Measured walking an
 
 ## Latest integration status — 27 November 2026
 
-The latest saved café PIE run passed 56 of 57 checks and traversed approximately 120 m using pawn movement and simulated engine key events. E opened dialogue, both choice branches were exercised, the parcel was collected and became hidden/noncolliding, the return conversation completed the objective, and movement/look controls were restored. Aoi's evaluated idle joints also changed over time.
+The café playtest passed all 62 checks on `L_SakuraStreet`. In 122 seconds the player covered 121 m, declined the errand, reopened the conversation, accepted the delivery, collected the parcel beside the noticeboard and returned it to Aoi. The test confirmed the active gameplay camera could turn toward Aoi and the parcel, the collected parcel stopped drawing and blocking the player, and movement and look controls returned after the final conversation.
 
-The remaining failure is `dialogue_typewriter_progress`. The first line appeared completely revealed too early after a simulated held E. `repair_cafe_input.py` includes a version 2 press latch that waits for E release before another interaction. Its authoring code awaits execution and a new passing Unreal validation run. The successful hand-in does not resolve this text reveal issue.
+The repaired interaction Blueprint waits for E to be released before acting on a second press. Holding E opened a single line that was still typing. A second press revealed the rest of that line, and a third showed both choices. Q closed the conversation. The run used pawn movement and Unreal's simulated key events. A physical keyboard playthrough remains outstanding.
 
-The Win64 Development build/cook/stage/archive finished with exit code 0. The recorded run used `-BuildOnly`, so packaged launch, packaged interactions and runtime performance remain unverified. Full raw logs and build output are local under `Saved/Prompt14/` and `Saved/Builds/Prompt14/`.
+## Windows Development build — 28 November 2026
+
+Unreal 5.8.4 built, cooked and archived Sakura Street for Win64 with the installed Windows SDK 10.0.26100.0. The packaged game opened the street and closed normally with exit code 0. Open `Saved/Builds/Prompt14/Windows/Play Sakura Street.cmd` to play the local build.
+
+All nine packaged café checks passed. Development teleports placed the player beside Aoi and the parcel. Simulated keys opened the choices, accepted the errand, collected the parcel and delivered it. The test observed the four quest states in order and measured the player's response to W both during dialogue and after closing it. The PIE run above covered the journey on foot.
+
+At the stationary spawn, the RTX 4050 Laptop GPU averaged **90.6 FPS** across 601 post-warmup frames, with an 11.04 ms mean and 12.61 ms 95th-percentile frame time. The native Unreal CSV and renderer log recorded D3D12, 1920×1080, 100% screen percentage, dynamic resolution off and VSync off. The sample covers the spawn view. A full-route performance measurement remains open.
+
+Run [the Windows verifier](../Tools/Unreal/Prompt14/Verify-Windows.ps1) to rebuild, capture and profile the game. Use `-SkipBuild` to test the existing archive. Run [the packaged café test](../Tools/Unreal/Prompt14/Test-PackagedCafe.ps1) to repeat the interactions. Both tests use the single-threaded CSV recorder and close their own game window after capture. Earlier instrumented runs recorded exit code 777003 during shutdown. The passing reports, frame data and original captures are local under `Saved/Prompt14/Windows/` and `Saved/Prompt14/PackagedCafe/`.
+
+![Aoi offers the tea errand in the Windows build at 1920×1080](Images/SliceOfLife/PackagedCafe.png)
+
+## Editor captures
 
 ![Dialogue choices outside HANA](Images/SliceOfLife/Dialogue.png)
 
 ![Completed tea errand](Images/SliceOfLife/QuestComplete.png)
 
-Both images are unmodified Unreal PIE captures at 1920×1020 and include editor chrome. The separate [player capture](Images/SliceOfLife/Player.png) is a 1920×1080 Unreal capture from candidate validation. These are retained development evidence from the recorded runs.
+Both images come directly from the passing café playtest at 1920×1020 and include editor chrome. The 1920×1080 [player capture](Images/SliceOfLife/Player.png) comes from the separate character test.

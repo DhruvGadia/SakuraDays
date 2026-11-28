@@ -1,7 +1,7 @@
 <#
 Build a map-specific Development package and verify its actual executable.
-Uses Unreal's native CSV frame commands and ExitAfterCsvProfiling for capture
-and shutdown. Does not change project defaults or kill user/editor processes.
+Uses Unreal's native CSV frame commands for capture and closes the game window
+once the profile is complete. Does not change project defaults.
 Use -BuildOnly -AllowReadOnlyPIE to cook already-saved assets during a PIE test.
 #>
 param(
@@ -78,7 +78,7 @@ try {
         Write-P14Report
         $p14BuildOut = Join-Path $p14Out 'build_stdout.log'
         $p14BuildErr = Join-Path $p14Out 'build_stderr.log'
-        $p14BuildArgs = 'BuildCookRun -project="{0}" -noP4 -platform=Win64 -clientconfig=Development -build -skipbuildeditor -cook -map={1} -stage -pak -iostore -archive -archivedirectory="{2}" -unattended -utf8output -WaitForUATMutex' -f $p14Project,$p14Map,$p14Archive
+        $p14BuildArgs = 'BuildCookRun -project="{0}" -noP4 -platform=Win64 -clientconfig=Development -build -skipbuildeditor -cook -iterate -map={1} -stage -pak -iostore -archive -archivedirectory="{2}" -unattended -utf8output -WaitForUATMutex' -f $p14Project,$p14Map,$p14Archive
         $p14BuildStart = Get-Date
         $p14CmdArgs = '/d /s /c ""{0}" {1}"' -f $p14Uat,$p14BuildArgs
         $p14BuildProcess = Start-Process -FilePath $env:ComSpec -ArgumentList $p14CmdArgs -WorkingDirectory $p14Root -WindowStyle Hidden -RedirectStandardOutput $p14BuildOut -RedirectStandardError $p14BuildErr -PassThru
@@ -101,21 +101,21 @@ try {
         # Native CSV frame commands run at frame 240, after ordinary game ticks.
         # A simple basename avoids nested command-line quote ambiguity. UserDir
         # keeps screenshots and CSV output under this task's Saved directory.
-        $p14LaunchArgs = '{0} -windowed -ResX=1920 -ResY=1080 -ForceRes -unattended -nosplash -UserDir="{1}" -abslog="{2}" -csvCaptureFrames={3} -csvCompression=0 -ExitAfterCsvProfiling -csvExecCmds="232:r.ScreenPercentage,233:r.VSync,234:sg.ShadowQuality,235:r.DynamicRes.OperationMode,240:Shot SHOWUI filename=P14_PackagedGameplay -nosuffix,270:HighResShot 1920x1080 filename=P14_PackagedScene" -seconds=90' -f $p14Map,$p14UserDir,$p14RuntimeLog,$CaptureFrames
+        $p14LaunchArgs = '{0} -windowed -ResX=1920 -ResY=1080 -ForceRes -nosplash -UserDir="{1}" -abslog="{2}" -csvCaptureFrames={3} -csvNoProcessingThread -csvCompression=0 -csvExecCmds="180:r.DynamicRes.OperationMode 0,181:r.ScreenPercentage 100,232:r.ScreenPercentage,233:r.VSync,234:sg.ShadowQuality,235:r.DynamicRes.OperationMode,240:Shot SHOWUI filename=P14_PackagedGameplay -nosuffix,270:HighResShot 1920x1080 filename=P14_PackagedScene"' -f $p14Map,$p14UserDir,$p14RuntimeLog,$CaptureFrames
         $p14Report.status = 'launching_packaged_game'
         Write-P14Report
         $p14LaunchStart = Get-Date
         # This is the interactive game window requested for launch verification,
         # not a background helper. Keep it visible so the renderer is active.
         $p14Game = Start-Process -FilePath $p14Exe -ArgumentList $p14LaunchArgs -WorkingDirectory (Split-Path -Parent $p14Exe) -WindowStyle Normal -PassThru
-        $p14LaunchExit = @(Wait-P14Process $p14Game 'Packaged game verification' 240)[-1]
+        $p14LaunchExit = & (Join-Path $PSScriptRoot 'Wait-CaptureAndClose.ps1') -Game $p14Game -UserDir $p14UserDir
         $p14Runtime = Get-Content -LiteralPath $p14RuntimeLog -Raw -ErrorAction SilentlyContinue
         $p14FatalLines = @($p14Runtime -split '\r?\n' | Where-Object { $_ -match 'Fatal error:|Unhandled Exception|Assertion failed:|LogScript: Warning: Script Msg: Accessed None|Failed to load.*L_SakuraStreet|TravelFailure|LogBlueprint: Error:' })
         $p14MapLoaded = $p14Runtime -match 'Bringing World.*L_SakuraStreet.*up for play'
-        $p14OwnExit = $p14Runtime -match 'CsvProfiler.ExitAfterCsvProfiling|FEngineLoop::Tick.Benchmarking|LogExit: Exiting'
+        $p14OwnExit = $p14Runtime -match 'LogExit: Exiting'
         $p14Report.launch = [ordered]@{ executable = $p14Exe; exit_code = $p14LaunchExit; seconds = ((Get-Date)-$p14LaunchStart).TotalSeconds; log = $p14RuntimeLog; map_load_logged = $p14MapLoaded; engine_shutdown_logged = $p14OwnExit; runtime_errors = $p14FatalLines; command_arguments = $p14LaunchArgs }
         $p14Report.launch.render_settings = @($p14Runtime -split '\r?\n' | Where-Object { $_ -match 'Chosen D3D12 Adapter|RHI Adapter Info:|RHI Adapter Name|r\.ScreenPercentage\s*=|r\.VSync\s*=|sg\.ShadowQuality\s*=|r\.DynamicRes\.OperationMode\s*=' } | Select-Object -Unique)
-        if ($p14LaunchExit -ne 0 -or -not $p14MapLoaded -or $p14FatalLines.Count -gt 0) { throw 'Packaged game launch or runtime validation failed; inspect packaged_runtime.log.' }
+        if ($p14LaunchExit -ne 0 -or -not $p14MapLoaded -or -not $p14OwnExit -or $p14FatalLines.Count -gt 0) { throw "Packaged game verification failed (exit $p14LaunchExit). Inspect packaged_runtime.log." }
         $p14Shots = @(Get-ChildItem -LiteralPath $p14UserDir -Filter 'P14_PackagedGameplay.png' -Recurse -File)
         if ($p14Shots.Count -ne 1) { throw 'Packaged screenshot not found in the isolated game UserDir.' }
         $p14Size = Get-P14PngSize $p14Shots[0].FullName
@@ -142,6 +142,7 @@ try {
             if ($p14FrameColumn -ge 0) {
                 # CSV event text may be quoted or contain commas. Parse fields
                 # with the framework CSV reader instead of splitting data rows.
+                if ($PSVersionTable.PSEdition -eq 'Desktop') { Add-Type -AssemblyName Microsoft.VisualBasic }
                 $p14Reader = [Microsoft.VisualBasic.FileIO.TextFieldParser]::new($p14Profile.FullName)
                 try {
                     $p14Reader.SetDelimiters(',')

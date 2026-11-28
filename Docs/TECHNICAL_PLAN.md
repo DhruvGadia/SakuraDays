@@ -1,10 +1,10 @@
 # SakuraDays technical plan
 
-## Current implementation — 27 November 2026
+## Current implementation — 28 November 2026
 
 The street now contains the Japanese town art pass, anime player, Aoi café interaction, UMG dialogue and session tea-parcel activity. Sakura Street uses BP_SakuraGameMode with BP_SakuraPlayer and the existing Third Person controller. The current character import and retarget assets are under Content/SakuraDays/Characters/FumiriyaCM. See [the activity guide](SLICE_OF_LIFE.md) for asset paths, controls and the latest validation limits.
 
-The player candidate passed 23 PIE checks. The full café run passed 56 of 57, with dialogue text reveal still requiring repair validation. A Win64 Development archive built successfully, with launch verification pending.
+The anime player passed 23 candidate checks in PIE. The street integration passed all 62 checks. On the repaired café Blueprint, holding E starts the line, a second press reveals it and a further press opens the choices. The run also checked idle and locomotion poses, conversation facing, the parcel hand-in and restoration of player controls. The Win64 Development build launched Sakura Street and passed all nine packaged café checks.
 
 ## Original implementation baseline
 

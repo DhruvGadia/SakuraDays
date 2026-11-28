@@ -1,10 +1,10 @@
 # SakuraDays 🌸
 
-**In development · Playable street and first café activity · Updated 27 November 2026**
+**In development · Playable street and first café activity · Updated 28 November 2026**
 
 SakuraDays is an anime-inspired slice-of-life game built with Unreal Engine 5.8 and Blender. Explore a quiet Japanese neighborhood during cherry blossom season, meet Aoi outside HANA Café, and help bring back a tea delivery.
 
-The project is an early playable milestone. Character polish, dialogue fixes, persistent progress, additional activities and release verification remain in progress.
+The first café errand is playable from start to finish. Character polish, persistent progress and additional activities remain in development.
 
 ![Sakura Street](Docs/Images/AnimeReferenceUpdate/MainStreet.png)
 
@@ -21,20 +21,20 @@ The project is an early playable milestone. Character polish, dialogue fixes, pe
 - UMG dialogue with speaker names, text progression, choices, interaction prompts and an objective display.
 - A tea-parcel errand with acceptance, pickup, return and concluding dialogue. Progress lasts for the current play session.
 
-![Café dialogue in PIE](Docs/Images/SliceOfLife/Dialogue.png)
+![Aoi offers the tea errand outside HANA in the Windows build](Docs/Images/SliceOfLife/PackagedCafe.png)
 
-*Actual gameplay capture showing Aoi, the player and the dialogue choices. This unmodified 1920×1020 capture includes editor chrome.*
+*Aoi offers the tea errand in the Windows Development build. Captured in-game at 1920×1080.*
 
 ## Current verification
 
 | Area | Latest recorded result |
 | --- | --- |
 | Anime player | 23/23 candidate PIE checks passed. Walking and running reached 180 and 430 cm/s. Turning, jump/landing, skeletal motion and stopping were exercised. |
-| Café activity | 56/57 integration checks passed across approximately 120 m of movement. Simulated engine keys exercised movement, sprint, E, Q and both choices. The parcel was collected, delivered and controls restored. |
-| Dialogue issue | The text reveal check failed when a simulated held E exposed the complete first line too early. A press-latch repair script is included and awaits another Unreal validation run. |
+| Café activity | 62/62 integration checks passed across 121 m of movement in PIE. The player declined, then accepted the offer, collected the parcel and returned it to Aoi. Movement and camera controls worked after the hand-in. |
+| Dialogue controls | Holding E opened one line and let it type. Releasing and pressing E again revealed that line. A further press showed the choices. The test used Unreal's simulated key events. |
 | Environment | Placement checks compared 752 existing actors. Earlier lighting passes and the reference follow-up each passed 32 PIE checks. |
-| Windows | A Win64 Development build/cook/archive completed successfully. Packaged launch and packaged interactions await verification. |
-| Performance | RTX 4050 laptop and 1080p are the target. A representative runtime benchmark remains pending. |
+| Windows | The Development build launched Sakura Street. A packaged playtest accepted the errand, collected the parcel, delivered it to Aoi and recovered movement after dialogue. All nine checks passed. |
+| Performance | The stationary street spawn averaged 90.6 FPS at native 1920×1080 on the RTX 4050 Laptop GPU. The 95th-percentile frame time was 12.61 ms over 601 samples. Full-route performance remains unmeasured. |
 
 These are recorded development results. Physical keyboard testing remains pending for the latest café integration. Aoi and the player share a base face and haircut. Facial animation, hair physics, NPC walking schedules, persistent saves and a café interior remain future work. A packaged release has yet to be published.
 
@@ -65,6 +65,8 @@ See the [activity guide](Docs/SLICE_OF_LIFE.md), [roadmap](Docs/ROADMAP.md) and 
 | Q | Leave the conversation |
 
 Talk to Aoi outside HANA, accept the errand, collect the wrapped parcel beside the neighborhood noticeboard, then return to Aoi. The objective display follows each step.
+
+For a local Windows Development build, run `Tools/Unreal/Prompt14/Verify-Windows.ps1` from PowerShell, then open `Saved/Builds/Prompt14/Windows/Play Sakura Street.cmd`. The launcher selects Sakura Street explicitly. The packaged café test and measured settings are in the [activity guide](Docs/SLICE_OF_LIFE.md).
 
 The project uses desktop scalability with hardware ray tracing disabled. Python scripts author and test editor assets. Gameplay uses Blueprints and UMG.
 

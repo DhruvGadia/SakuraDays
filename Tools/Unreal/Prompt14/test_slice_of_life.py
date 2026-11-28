@@ -348,6 +348,14 @@ def run_plan():
     check('E_binding_opens_conversation', prop('ConversationOpen') and locks(True))
     if not prop('ConversationOpen'):
         raise RuntimeError('The E input did not open the nearby café conversation.')
+    line = str(prop('FullLine'))
+    yield from tap('E')
+    check('E_repress_reveals_same_line', prop('ConversationOpen') and
+          prop('DialogueStep') == 1 and prop('RevealNow') and
+          widget_text('DialogueBody') == line, visible=widget_text('DialogueBody'))
+    yield from tap('E')
+    check('next_E_repress_opens_choices', prop('DialogueStep') == 3 and
+          '2' in widget_text('ChoiceText'), choices=widget_text('ChoiceText'))
     yield from tap('Q')
     check('Q_binding_exits_conversation', not prop('ConversationOpen') and locks(False))
     input_edge('LeftShift', True)

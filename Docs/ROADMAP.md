@@ -1,6 +1,6 @@
 # SakuraDays roadmap
 
-Updated 27 November 2026 from the current assets and saved development checks.
+Updated 28 November 2026 from the current assets and saved development checks.
 
 ## Current milestone — An afternoon at HANA
 
@@ -13,17 +13,15 @@ Explore Sakura Street, meet Aoi, choose whether to help, collect a tea parcel an
 | Anime atmosphere | Lighting/material refinement passes, blossom wind and Niagara petals are implemented. |
 | Anime player | Assigned to Sakura Street after 23 candidate PIE checks passed. |
 | Café NPC | Aoi has a distinct uniform and hair material, idle animation, interaction prompt and conversation facing. |
-| Dialogue and activity | Choices, objective HUD, pickup and hand-in exercised in PIE. Latest integration run passed 56 of 57 checks. |
-| Remaining dialogue fix | Validate the included E press-latch repair against the early full-line reveal failure. |
-| Windows package | Development build/cook/archive succeeded. Launch and packaged gameplay verification remain pending. |
+| Dialogue and activity | All 62 café PIE checks passed, including line reveal on a separate E press, both choices, parcel pickup and hand-in, updated objectives and return to exploration. |
+| Windows package | The Development build launched Sakura Street. All nine packaged café checks passed, including hand-in, restored movement and clean exit. |
 
 ## Next work
 
-1. Apply and verify the E press-latch repair, then repeat the complete café interaction and errand with physical keyboard input.
-2. Launch the Windows Development package and verify its map, controls, dialogue and errand.
-3. Profile representative 1080p movement and dialogue on the RTX 4050 laptop.
-4. Improve character contacts, clothing, facial expression and visual consistency.
-5. Add persistent activity progress and additional NPC behavior as the next gameplay scope is agreed.
+1. Play through the café conversation and tea errand with a physical keyboard and mouse to assess timing and camera comfort.
+2. Profile the complete walking route and dialogue at 1080p on the RTX 4050 laptop.
+3. Improve character contacts, clothing, facial expression and visual consistency.
+4. Add persistent activity progress and additional NPC behavior as the next gameplay scope is agreed.
 
 ## Future expansion
 
