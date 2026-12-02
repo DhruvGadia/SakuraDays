@@ -1,6 +1,6 @@
 # SakuraDays roadmap
 
-Updated 28 November 2026 from the current assets and saved development checks.
+Updated 3 December 2026 from the current assets and saved development checks.
 
 ## Current milestone — An afternoon at HANA
 
@@ -9,6 +9,7 @@ Explore Sakura Street, meet Aoi, choose whether to help, collect a tea parcel an
 | Area | Progress |
 | --- | --- |
 | Street layout and collision | Implemented with a 60 m route, sidewalks, player spawn and reference camera. |
+| Residential lane | A shared lane at the café end leads to a garden bench. Extra backstreets, house lots and wooded ridgelines are visible through the gaps along Main Street. |
 | Japanese town art | Houses, café, ramen shop, signs, utility details, props and shrine entrance are placed. |
 | Anime atmosphere | Lighting/material refinement passes, blossom wind and Niagara petals are implemented. |
 | Anime player | Assigned to Sakura Street after 23 candidate PIE checks passed. |
@@ -25,6 +26,6 @@ Explore Sakura Street, meet Aoi, choose whether to help, collect a tea parcel an
 
 ## Future expansion
 
-Café interior, more townspeople and everyday activities, ambient audio, and additional town areas remain planned. School, riverside, station, hilltop, sunset and festival references guide future expansion. Their presence in the reference set does not establish implemented playable areas.
+The first expansion is a compact residential lane off Sakura Main Street. Later phases connect the riverside, school and station into a walking loop, then add a climb to the overlook, a sunset clearing and a seasonal shrine festival. The [town expansion plan](TOWN_EXPANSION.md) maps all nine locations, the activities they support, and the playtest and performance targets for each phase.
 
 See the [activity guide](SLICE_OF_LIFE.md) for controls and [README](../README.md) for the current test limits.
