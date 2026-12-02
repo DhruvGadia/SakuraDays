@@ -119,4 +119,8 @@ The visual direction follows the supplied anime game references, with a contempo
 
 The player and Aoi derive from **Sakurada Fumiriya**, a pixiv VRoid Studio beta sample released under **CC0 1.0 Universal**. Source files, hashes, modifications and publisher links are recorded in the [character provenance](SourceArt/Characters/SakuradaFumiriya/PROVENANCE.md). Locomotion uses existing Unreal template animation assets, governed by their applicable Epic terms.
 
-A project-wide license has yet to be specified. Contact the project owner before reusing project content.
+## License
+
+Original SakuraDays project material owned by the project author is available under the [MIT License](LICENSE).
+
+This license does not relicense third-party content. Unreal Engine, Epic template assets and any other third-party material remain subject to their respective license terms. The CC0 Sakurada Fumiriya source remains available under CC0 1.0 Universal, as documented in the asset credits above. Check the applicable asset licenses before redistributing third-party content.
