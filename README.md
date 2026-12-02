@@ -17,6 +17,7 @@ The first café errand is playable from start to finish. Character polish, persi
 - Japanese houses, HANA Café, a ramen shop, authored Japanese signs, vending machines, bicycles, utility poles and wires, drainage, garden walls and a shrine entrance.
 - Editable Blender building, prop and sakura kits, with Unreal import and repeatable scene placement scripts.
 - Refined spring daylight, materials, atmospheric depth, blossom wind and Niagara falling petals.
+- **After the Rain**, an original 19.2-second instrumental loop, plays softly as you explore Sakura Street. [Listen to the track (WAV)](SourceArt/Audio/AfterTheRain/AfterTheRain.wav)
 - An anime player adapted from pixiv's CC0 Sakurada Fumiriya sample, with a humanoid skeleton, retargeted Animation Blueprint, idle, walking, running, turning and jumping.
 - Aoi at HANA, with a café uniform, darker hair, idle animation and conversation facing.
 - UMG dialogue with speaker names, text progression, choices, interaction prompts and an objective display.
