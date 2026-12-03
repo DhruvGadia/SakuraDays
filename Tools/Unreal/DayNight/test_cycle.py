@@ -1,5 +1,6 @@
 """Sample the saved sequence in a real PIE world. Leave editor assets untouched."""
 import json
+import os
 import struct
 import time
 import traceback
@@ -7,7 +8,8 @@ from pathlib import Path
 
 import unreal as u
 
-OUT = Path(__file__).resolve().parents[3] / "Saved/DayNight/PIE"
+PAINT_REVIEW = os.environ.get("SAKURA_PAINT_REVIEW") == "1"
+OUT = Path(__file__).resolve().parents[3] / ("Saved/PaintedSpring/PIE" if PAINT_REVIEW else "Saved/DayNight/PIE")
 OUT.mkdir(parents=True, exist_ok=True)
 LEVEL = u.get_editor_subsystem(u.LevelEditorSubsystem)
 EDITOR = u.get_editor_subsystem(u.UnrealEditorSubsystem)
@@ -16,6 +18,8 @@ VIEWS = [
     ("Afternoon",0,0,5.5), ("Dusk",120,.82,.16), ("Midnight",270,1,0),
     ("Dawn",465,.26,1.8), ("Courtyard",40,0,None), ("NightWalk",270,1,0),
 ]
+if PAINT_REVIEW:
+    VIEWS += [("Cafe",35,0,None),("SpringGarden",25,0,None)]
 state = {"phase":"start","index":0,"since":time.monotonic()}
 report = {"samples":[]}
 start = time.monotonic()
@@ -72,6 +76,14 @@ def tick(dt):
                 assert mats and all(m.startswith("M_Cel_") for m in mats), (label,mats)
                 report[label+"_cel_slots"] = len(mats)
             assert "SD_GardenArt_CourtyardWater" in actors and "SD_GardenArt_ShrineWater" in actors
+            if PAINT_REVIEW:
+                for label in ("Paint_Primrose_00","Paint_PetalDrift_00","SD_Shrub00_1"):
+                    assert "/PaintedSpring/" in actors[label].static_mesh_component.static_mesh.get_path_name()
+                assert actors["Residential_TownHorizon"].static_mesh_component.static_mesh.get_name()=="SM_SatoyamaVillage"
+                for label in ("SD_Sakura_RightNear","SD_Cafe_HANA","PaintedSpring_ForestRidges","Residential_TownHorizon"):
+                    assert any(m and "/PaintedSpring/" in m.get_path_name()
+                               for m in actors[label].static_mesh_component.get_materials()), label
+                report["painted_assets_loaded"] = True
             goto("walk")
             return
         player, actors = state["player"], state["actors"]
@@ -97,6 +109,12 @@ def tick(dt):
             if name=="Courtyard":
                 camera.root_component.set_mobility(u.ComponentMobility.MOVABLE)
                 pos,target = u.Vector(-3680,220,146),u.Vector(-3850,382,53)
+                camera.set_actor_location(pos,False,False)
+                camera.set_actor_rotation(u.MathLibrary.find_look_at_rotation(pos,target),False)
+            elif name=="Cafe":
+                camera = actors["JP_Camera_Hana"]
+            elif name=="SpringGarden":
+                pos,target = u.Vector(-293,-295,103),u.Vector(120,-605,95)
                 camera.set_actor_location(pos,False,False)
                 camera.set_actor_rotation(u.MathLibrary.find_look_at_rotation(pos,target),False)
             pc.set_view_target_with_blend(pawn if name=="NightWalk" else camera,0.)

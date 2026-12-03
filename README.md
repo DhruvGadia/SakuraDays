@@ -6,9 +6,13 @@ SakuraDays is an anime-inspired slice-of-life game built with Unreal Engine 5.8 
 
 The first café errand is playable from start to finish. Character polish, persistent progress and additional activities remain in development.
 
-![HANA Café, Aoi, the pedestrian-priority road marking and the hillside beyond Sakura Street](Docs/Images/TownExpansion/Reference.png)
+![Afternoon on Sakura Street, with pale cherry blossoms above the road and HANA Café on the left](Docs/Images/PaintedSpring/Afternoon.jpg)
 
-*The fixed reference camera in the expanded Sakura Street map. Captured in Unreal Play-in-Editor at 1920×1080.*
+*Sakura Street at 3 p.m., from its fixed reference camera in Unreal Play-in-Editor. All four images here were captured at 1920×1080.*
+
+| Before the spring art pass, same camera | Midnight, same camera | HANA Café in the afternoon |
+| --- | --- | --- |
+| ![Earlier pink canopy and plain plaster fronts](Docs/Images/PaintedSpring/BeforeAfternoon.jpg) | ![Warm windows and lamps illuminating the sidewalk beneath dark cherry branches](Docs/Images/PaintedSpring/Midnight.jpg) | ![HANA's timber window frames, rose awning and Japanese signs](Docs/Images/PaintedSpring/Cafe.jpg) |
 
 ## Implemented features
 
@@ -16,7 +20,9 @@ The first café errand is playable from start to finish. Character polish, persi
 - A shared residential lane off the HANA end of Main Street, with garden entrances, mailboxes, bicycle parking and a bench beneath a weeping cherry. The café approach carries the road marking 歩行者優先 (“pedestrians have priority”).
 - Japanese houses, HANA Café, a ramen shop, authored Japanese signs, vending machines, bicycles, utility poles and wires, drainage, garden walls and a shrine entrance.
 - Editable Blender building, prop and sakura kits, with Unreal import and repeatable scene placement scripts.
-- Refined spring daylight, materials, atmospheric depth, blossom wind and Niagara falling petals.
+- Spring afternoons turn to moonlight and dawn on a 12-minute loop. Seven street lamps and windows on 39 houses glow as dusk settles. Both the player and Aoi use cel-shaded materials.
+- Thirteen cherry trees carry painted blossom sprays with gaps between branches. Wind stirs the canopy, Niagara petals fall, and scattered petals collect by the curb. Beyond the last roofs, green and pink orchard crowns lead into three layers of wooded hills.
+- Brush-textured plaster, siding, roofs, woodwork and awnings give the buildings distinct finishes. Tea hedges and primrose pots line the street. Look for rippling water basins in the courtyard and by the shrine.
 - **After the Rain**, an original 19.2-second instrumental loop, plays softly as you explore Sakura Street. [Listen to the track (WAV)](SourceArt/Audio/AfterTheRain/AfterTheRain.wav)
 - An anime player adapted from pixiv's CC0 Sakurada Fumiriya sample, with a humanoid skeleton, retargeted Animation Blueprint, idle, walking, running, turning and jumping.
 - Aoi at HANA, with a café uniform, darker hair, idle animation and conversation facing.
@@ -25,7 +31,7 @@ The first café errand is playable from start to finish. Character polish, persi
 
 ![Aoi offers the tea errand outside HANA in the Windows build](Docs/Images/SliceOfLife/PackagedCafe.png)
 
-*Aoi offers the tea errand in the Windows Development build. Captured in-game at 1920×1080.*
+*Aoi offers the tea errand in an earlier Windows Development build. Captured in-game at 1920×1080.*
 
 ## More screenshots
 
@@ -37,7 +43,7 @@ The first café errand is playable from start to finish. Character polish, persi
 | Walking into the new lane | Looking back from the courtyard |
 | ![The residential lane beyond the yellow centerline](Docs/Images/TownExpansion/ResidentialEntrance.png) | ![The anime player beside the courtyard bench](Docs/Images/TownExpansion/ResidentialGameplay.png) |
 
-These are captured Unreal development views. The café image above shows the packaged game with the dialogue interface.
+These views document earlier stages of the town. [View the original residential expansion from the fixed camera.](Docs/Images/TownExpansion/Reference.png)
 
 ## Example activity
 
@@ -51,13 +57,14 @@ Watch the tea hand-in and the walk into the residential lane in this 45-second s
 
 | Area | Latest recorded result |
 | --- | --- |
+| Spring art and lighting | Eight 1080p Play-in-Editor captures of `L_SakuraStreet` show afternoon, dusk, midnight, dawn, the café and its gardens. The test checked the painted meshes and materials, all 16 cel-shaded material slots on each character, player movement and the clock looping back to afternoon. Each of the seven lamps measured 0 lumens in afternoon light and 500 at midnight. |
 | Anime player | 23/23 candidate PIE checks passed. Walking and running reached 180 and 430 cm/s. Turning, jump/landing, skeletal motion and stopping were exercised. |
-| Café activity | All 62 integration checks passed on the expanded map in PIE with a fixed 30 Hz simulation step. The player covered 122 m, declined and then accepted the offer, collected the parcel, returned it to Aoi and regained movement and camera control. |
+| Café activity | All 62 integration checks passed on the painted street in PIE with a fixed 30 Hz simulation step. The player covered 122 m, declined and then accepted the offer, collected the parcel, returned it to Aoi and regained movement and camera control. |
 | Dialogue controls | Holding E opened one line and let it type. Releasing and pressing E again revealed that line. A further press showed the choices. The test used Unreal's simulated key events. |
 | Environment | Placement checks compared 752 existing actors. Earlier lighting passes and the reference follow-up each passed 32 PIE checks. |
 | Residential expansion | The player walked the entrance ramp, reached the courtyard and returned to the HANA sidewalk. Fourteen grounded waypoints covered about 79 m. Five 1080p PIE captures document the new street views. |
-| Windows | The Development build launched Sakura Street. A packaged playtest accepted the errand, collected the parcel, delivered it to Aoi and recovered movement after dialogue. All nine checks passed. |
-| Performance | A 19 m out-and-back walk on the new lane averaged 103.4 FPS on the RTX 4050 Laptop GPU in a native 1920×1080 offscreen Windows Development run. The 95th-percentile frame time was 11.34 ms across 1,072 measured frames. The full café route still needs a comparable profile. |
+| Windows, before the spring art pass | The Development build launched Sakura Street. A packaged playtest accepted the errand, collected the parcel, delivered it to Aoi and recovered movement after dialogue. All nine checks passed. The new lighting and art still need a packaged playtest. |
+| Performance, before the spring art pass | A 19 m out-and-back walk on the residential lane averaged 103.4 FPS on the RTX 4050 Laptop GPU in a native 1920×1080 offscreen Windows Development run. The 95th-percentile frame time was 11.34 ms across 1,072 measured frames. The revised street and full café route still need a comparable profile. |
 
 These are recorded development results. Physical keyboard testing remains pending for the latest café integration. Aoi and the player share a base face and haircut. Facial animation, hair physics, NPC walking schedules, persistent saves and a café interior remain future work. A packaged release has yet to be published.
 
@@ -91,6 +98,8 @@ Talk to Aoi outside HANA, accept the errand, collect the wrapped parcel beside t
 
 To find the residential lane, face away from the shrine at the end of Main Street and walk past HANA. The yellow centerline ends at the shared lane. Follow the garden walls to the weeping cherry and bench.
 
+To see the evening lights, start Play on Sakura Street and stay near HANA. The clock starts at 3 p.m. and advances one game hour every 30 seconds. At about 90 seconds, the windows are already glowing.
+
 For a local Windows Development build, run `Tools/Unreal/Prompt14/Verify-Windows.ps1` from PowerShell, then open `Saved/Builds/Prompt14/Windows/Play Sakura Street.cmd`. The launcher selects Sakura Street explicitly. The packaged café test and measured settings are in the [activity guide](Docs/SLICE_OF_LIFE.md).
 
 The project uses desktop scalability with hardware ray tracing disabled. Python scripts author and test editor assets. Gameplay uses Blueprints and UMG.
@@ -107,7 +116,9 @@ The project uses desktop scalability with hardware ray tracing disabled. Python 
 | `Content/ThirdPerson/`, `Content/Characters/`, `Content/Input/` | Existing template and shared content |
 | `SourceArt/Architecture/`, `SourceArt/Environment/`, `SourceArt/Foliage/` | Editable Blender kits, FBX exports and previews |
 | `SourceArt/Characters/` | Character source, conversion scripts, Aoi uniform and tea parcel |
+| `SourceArt/PaintedSpring/` | Procedural source art for blossoms, painted finishes, ridge scenery and garden meshes |
 | `Tools/Unreal/` | Import, assembly, refinement and PIE validation workflows |
+| `Tools/Unreal/DayNight/`, `Tools/Unreal/PaintedSpring/` | Day/night sequence, lighting, street art placement and Play-in-Editor capture scripts |
 | `Tools/Unreal/Prompt14/` | Character, café gameplay and Windows verification scripts |
 | `Docs/`, `References/` | Guides, screenshots and visual references |
 
