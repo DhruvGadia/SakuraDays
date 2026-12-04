@@ -10,9 +10,13 @@ The first café errand is playable from start to finish. Character polish, persi
 
 *Sakura Street at 3 p.m., from its fixed reference camera in Unreal Play-in-Editor. All four images here were captured at 1920×1080.*
 
-| Before the spring art pass, same camera | Midnight, same camera | HANA Café in the afternoon |
-| --- | --- | --- |
-| ![Earlier pink canopy and plain plaster fronts](Docs/Images/PaintedSpring/BeforeAfternoon.jpg) | ![Warm windows and lamps illuminating the sidewalk beneath dark cherry branches](Docs/Images/PaintedSpring/Midnight.jpg) | ![HANA's timber window frames, rose awning and Japanese signs](Docs/Images/PaintedSpring/Cafe.jpg) |
+![Midnight on Sakura Street, with rose-pink cherry blossoms, glowing windows and street lamps](Docs/Images/PaintedSpring/Midnight.jpg)
+
+*Midnight from the same camera, captured in Unreal Play-in-Editor at 1920×1080.*
+
+| Earlier street view | HANA Café in the afternoon |
+| --- | --- |
+| ![Earlier pink canopy and plain plaster fronts](Docs/Images/PaintedSpring/BeforeAfternoon.jpg) | ![HANA's timber window frames, rose awning and Japanese signs](Docs/Images/PaintedSpring/Cafe.jpg) |
 
 ## Implemented features
 
