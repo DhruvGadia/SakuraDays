@@ -80,7 +80,13 @@ def tick(dt):
                 for label in ("Paint_Primrose_00","Paint_PetalDrift_00","SD_Shrub00_1"):
                     assert "/PaintedSpring/" in actors[label].static_mesh_component.static_mesh.get_path_name()
                 assert actors["Residential_TownHorizon"].static_mesh_component.static_mesh.get_name()=="SM_SatoyamaVillage"
-                for label in ("SD_Sakura_RightNear","SD_Cafe_HANA","PaintedSpring_ForestRidges","Residential_TownHorizon"):
+                crowns = [a.static_mesh_component for label,a in actors.items()
+                          if label.startswith("SD_Sakura_") or label in
+                          ("Residential_BackCherry","Residential_CourtyardBlossom","Residential_EntranceBlossom")]
+                assert len(crowns) == 13 and all(
+                    c.get_material(1).get_name() == "M_Anime_f5817154e756282d" for c in crowns)
+                report["original_blossom_crowns"] = len(crowns)
+                for label in ("SD_Cafe_HANA","PaintedSpring_ForestRidges","Residential_TownHorizon"):
                     assert any(m and "/PaintedSpring/" in m.get_path_name()
                                for m in actors[label].static_mesh_component.get_materials()), label
                 report["painted_assets_loaded"] = True

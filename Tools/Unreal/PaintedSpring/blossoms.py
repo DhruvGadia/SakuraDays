@@ -1,4 +1,4 @@
-"""Give the authored V2 sakura crowns a four-spray atlas and a shared painted light volume."""
+"""Use the street's original rose crowns; keep the painted atlas recipe available."""
 from pathlib import Path
 
 import unreal as u
@@ -6,6 +6,7 @@ import unreal as u
 
 DEST = "/Game/SakuraDays/Environment/PaintedSpring/Blossoms"
 WIND = "/Game/SakuraDays/Environment/Foliage/Sakura/Prompt12/Materials/r_3c1d065b6c/M_Sakura_Blossom_Wind"
+STREET_CROWN = "/Game/SakuraDays/Environment/AnimeRefinement/Pass2/M_Anime_f5817154e756282d"
 TIME = "/Game/SakuraDays/Environment/DayNight/MPC_StreetTime"
 ATLAS = Path(__file__).resolve().parents[3] / "SourceArt/PaintedSpring/Blossoms/T_SakuraPaintedSprays.png"
 LIB = u.MaterialEditingLibrary
@@ -109,7 +110,9 @@ def apply():
     world = u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()
     if world.get_name() != "L_SakuraStreet":
         raise RuntimeError("Load Sakura Street before painting the trees")
-    mat = painted_material()
+    mat = u.load_asset(STREET_CROWN)
+    if not isinstance(mat, u.Material):
+        raise RuntimeError("Missing original street blossom material: " + STREET_CROWN)
     trees = []
     for actor in u.get_editor_subsystem(u.EditorActorSubsystem).get_all_level_actors():
         for comp in actor.get_components_by_class(u.StaticMeshComponent):
@@ -129,4 +132,4 @@ def apply():
             trees.append(actor.get_actor_label())
     if not trees:
         raise RuntimeError("No V2 street trees received the painted material")
-    return {"trees": sorted(trees), "tree_count": len(trees), "atlas": ATLAS.name}
+    return {"trees": sorted(trees), "tree_count": len(trees), "material": mat.get_path_name()}

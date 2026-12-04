@@ -1,12 +1,12 @@
 # SakuraDays 🌸
 
-**In development · Sakura Street, residential lane and first café activity · Updated 3 December 2026**
+**In development · Sakura Street, residential lane and first café activity · Updated 4 December 2026**
 
 SakuraDays is an anime-inspired slice-of-life game built with Unreal Engine 5.8 and Blender. Explore a quiet Japanese neighborhood during cherry blossom season, meet Aoi outside HANA Café, and help bring back a tea delivery.
 
 The first café errand is playable from start to finish. Character polish, persistent progress and additional activities remain in development.
 
-![Afternoon on Sakura Street, with pale cherry blossoms above the road and HANA Café on the left](Docs/Images/PaintedSpring/Afternoon.jpg)
+![Afternoon on Sakura Street, with rose-pink cherry blossoms above the road and HANA Café on the left](Docs/Images/PaintedSpring/Afternoon.jpg)
 
 *Sakura Street at 3 p.m., from its fixed reference camera in Unreal Play-in-Editor. All four images here were captured at 1920×1080.*
 
@@ -21,7 +21,7 @@ The first café errand is playable from start to finish. Character polish, persi
 - Japanese houses, HANA Café, a ramen shop, authored Japanese signs, vending machines, bicycles, utility poles and wires, drainage, garden walls and a shrine entrance.
 - Editable Blender building, prop and sakura kits, with Unreal import and repeatable scene placement scripts.
 - Spring afternoons turn to moonlight and dawn on a 12-minute loop. Seven street lamps and windows on 39 houses glow as dusk settles. Both the player and Aoi use cel-shaded materials.
-- Thirteen cherry trees carry painted blossom sprays with gaps between branches. Wind stirs the canopy, Niagara petals fall, and scattered petals collect by the curb. Beyond the last roofs, green and pink orchard crowns lead into three layers of wooded hills.
+- Thirteen cherry trees use the original full pink blossom clusters. They catch the afternoon sun and keep their rose color under the evening lamps. Wind stirs the canopy, Niagara petals fall, and scattered petals collect by the curb. Beyond the last roofs, green and pink orchard crowns lead into three layers of wooded hills.
 - Brush-textured plaster, siding, roofs, woodwork and awnings give the buildings distinct finishes. Tea hedges and primrose pots line the street. Look for rippling water basins in the courtyard and by the shrine.
 - **After the Rain**, an original 19.2-second instrumental loop, plays softly as you explore Sakura Street. [Listen to the track (WAV)](SourceArt/Audio/AfterTheRain/AfterTheRain.wav)
 - An anime player adapted from pixiv's CC0 Sakurada Fumiriya sample, with a humanoid skeleton, retargeted Animation Blueprint, idle, walking, running, turning and jumping.
